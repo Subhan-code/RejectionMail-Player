@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rejection Sound Player - The Developer's Coping Mechanism</title>
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="blob-bg"></div>
+    <div class="blob-bg blob-2"></div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <span class="icon">RSP</span>
+            <span class="text">RejectionMail</span>
+        </div>
+        <div class="nav-actions">
+            <!-- Replace '#github' with your actual repo URL -->
+            <a href="https://github.com/Subhan-code/RejectionMail-Player" target="_blank" class="github-btn"
+                id="github-star-btn">
+                <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor">
+                    <path
+                        d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z">
+                    </path>
+                </svg>
+                <div class="star-content">
+                    <span class="star-text">Star</span>
+                    <span class="star-count" id="repo-star-count" style="display: none;" title="Loading...">...</span>
+                </div>
+            </a>
+            <a href="RejectionMail.zip" download class="nav-cta">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"
+                    style="vertical-align: middle; margin-right: 4px;">
+                    <path
+                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5.46 5.12c1.23 1.34 2.01 3.03 2.37 4.88H13.6c-.46-1.57-1.68-2.81-3.23-3.32l5.09-8.81c0 .01.01.01 0 7.25zM12 15c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3zm-6.23-.4c-.11-.5-.17-1.03-.17-1.6 0-2.45 1.39-4.57 3.44-5.59l-5.02 8.68c1.07 3.04 3.75 5.35 7.12 6.03l-4.22-7.3c-.5-.73-.83-1.59-.97-2.5v.28zm8.68 7.3l-4.22-7.3c.69 1.15 1.95 1.94 3.42 1.94h10.05c-1.12 3.65-4.4 6.36-8.32 6.36.35 0 .71-.03 1.07-.1v-.9z" />
+                </svg>Get Extension
+            </a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero hidden">
+            <div class="badge">Version 1.0 Now Live</div>
+            <h1 class="hero-title">Turn the Pain of Rejection<br>into a <span class="gradient-text">Hilarious
+                    "FAAAAH!"</span></h1>
+            <p class="hero-subtitle">The ultimate Chrome extension that automatically plays a dramatic sound whenever
+                you open a job rejection email in Gmail. Because if you can't get the offer, you might as well get a
+                laugh.</p>
+
+            <div class="hero-actions">
+                <a href="RejectionMail.zip" download class="btn btn-primary">
+                    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor">
+                        <path
+                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5.46 5.12c1.23 1.34 2.01 3.03 2.37 4.88H13.6c-.46-1.57-1.68-2.81-3.23-3.32l5.09-8.81c0 .01.01.01 0 7.25zM12 15c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3zm-6.23-.4c-.11-.5-.17-1.03-.17-1.6 0-2.45 1.39-4.57 3.44-5.59l-5.02 8.68c1.07 3.04 3.75 5.35 7.12 6.03l-4.22-7.3c-.5-.73-.83-1.59-.97-2.5v.28zm8.68 7.3l-4.22-7.3c.69 1.15 1.95 1.94 3.42 1.94h10.05c-1.12 3.65-4.4 6.36-8.32 6.36.35 0 .71-.03 1.07-.1v-.9z" />
+                    </svg>Download for Chrome <span class="arrow">↓</span>
+                </a>
+                <a href="#how-to-install" class="btn btn-secondary">How to Install</a>
+            </div>
+        </section>
+
+        <section id="demo" class="demo-section hidden">
+            <div class="glass-panel">
+                <div class="panel-header">
+                    <div class="browser-dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="browser-tab">mail.google.com</div>
+                </div>
+                <div class="panel-body">
+                    <div class="email-mockup">
+                        <div class="email-header">
+                            <div class="email-subject">Update on your application...</div>
+                            <div class="email-sender">Recruiting Team &lt;careers@techcorp.com&gt;</div>
+                        </div>
+                        <div class="email-content">
+                            <p>Hi there,</p>
+                            <p>Thank you for taking the time to interview with us.</p>
+                            <p class="highlight-rejection">Unfortunately, after careful consideration, we have decided
+                                to move forward with other candidates whose experience better aligns with our current
+                                needs.</p>
+                            <p>We wish you the best of luck in your job search.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="demo-controls">
+                    <button id="demo-btn" class="interactive-demo-btn">
+                        <div class="btn-content">
+                            <span class="icon">Play</span>
+                            <span class="text">Simulate Opening Email</span>
+                        </div>
+                    </button>
+                    <!-- Audio element -->
+                    <audio id="demo-audio" src="../rejection-sound-extension/fahhhhh.mp3"></audio>
+                </div>
+                <div id="sound-wave" class="sound-wave-container">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features-grid">
+            <div class="feature-card hidden">
+                <h3>Seamless Gmail Integration</h3>
+                <p>Runs silently in the background while you browse Gmail. Detects over 20+ common corporate rejection
+                    phrases instantly.</p>
+            </div>
+            <div class="feature-card hidden delay-1">
+                <h3>100% Privacy Focused</h3>
+                <p>All text parsing happens completely locally in your browser. We never send your emails to any
+                    external servers.</p>
+            </div>
+            <div class="feature-card hidden delay-2">
+                <h3>Lightweight & Fast</h3>
+                <p>Built with vanilla JavaScript, ensuring zero impact on your browser's performance or battery life.
+                </p>
+            </div>
+        </section>
+
+        <section id="how-to-install" class="install-guide hidden">
+            <div class="install-header">
+                <h2>Installation Guide</h2>
+                <p>Chrome currently requires extensions not in the Chrome Web Store to be installed manually via
+                    Developer Mode.</p>
+            </div>
+
+            <div class="install-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>Download & Extract</h4>
+                        <p>Click the download button above to get <strong>RejectionMail.zip</strong>, then extract it to
+                            a folder on your computer.</p>
+                    </div>
+                </div>
+                <div class="step delay-1">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>Enable Developer Mode</h4>
+                        <p>Open Chrome and navigate to <code>chrome://extensions/</code>. Toggle on <strong>"Developer
+                                mode"</strong> in the top right corner.</p>
+                    </div>
+                </div>
+                <div class="step delay-2">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h4>Load Unpacked</h4>
+                        <p>Click the <strong>"Load unpacked"</strong> button in the top left and select the folder you
+                            extracted in Step 1.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="install" class="bottom-cta hidden">
+            <h2>Ready to face the inbox?</h2>
+            <p>Join thousands of developers coping with the current market.</p>
+            <a href="RejectionMail.zip" download class="btn btn-primary large shadow-glow">
+                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="currentColor">
+                    <path
+                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5.46 5.12c1.23 1.34 2.01 3.03 2.37 4.88H13.6c-.46-1.57-1.68-2.81-3.23-3.32l5.09-8.81c0 .01.01.01 0 7.25zM12 15c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3zm-6.23-.4c-.11-.5-.17-1.03-.17-1.6 0-2.45 1.39-4.57 3.44-5.59l-5.02 8.68c1.07 3.04 3.75 5.35 7.12 6.03l-4.22-7.3c-.5-.73-.83-1.59-.97-2.5v.28zm8.68 7.3l-4.22-7.3c.69 1.15 1.95 1.94 3.42 1.94h10.05c-1.12 3.65-4.4 6.36-8.32 6.36.35 0 .71-.03 1.07-.1v-.9z" />
+                </svg>Download Extension ZIP
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Built by <a href="https://x.com/SubhanHQ" target="_blank" rel="noreferrer">Syed Subhan</a>. The source
+                code is
+                available on <a href="https://github.com/Subhan-code/RejectionMail-Player" target="_blank"
+                    rel="noreferrer">GitHub</a>.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
